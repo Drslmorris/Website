@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Morris – Consultant Oncologist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">Dr Morris Oncology</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="appointment.html">Contact</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
 
+  <main>
+    <div class="container" style="padding-bottom: 8rem;">
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <h1>Dr Morris – Consultant Oncologist</h1>
+            <p>Providing personalised oncology care with compassion, clarity, and expert clinical judgement to ensure every patient receives clear guidance and the highest standard of treatment.</p>
+            <p><a class="button" href="mailto:PA.Smorris@hcaconsultant.co.uk?subject=Appointment%20Request">Click here to request an appointment</a></p>
+          </div>
+          <div class="hero-photo">
+            <img src="dr-stephen-morris-removebg-preview.png" alt="Portrait of Dr Stephen Morris" loading="lazy">
+          </div>
+        </div>
+        <div class="hero-contact">
+          <p>Email my secretary <strong>Sally Isaacs</strong> to arrange appointments.</p>
+          <p><strong>Email:</strong> <a href="mailto:PA.Smorris@hcaconsultant.co.uk">PA.Smorris@hcaconsultant.co.uk</a></p>
+          <p><strong>Phone:</strong> 020 7234 2939</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>London Bridge Hospital, 29 Tooley Street, London SE1 2PR</p>
+      <p>Phone: 020 7234 2939 | Email: PA.Smorris@hcaconsultant.co.uk</p>
+      <p>&copy; <span id="year"></span> Dr Morris Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

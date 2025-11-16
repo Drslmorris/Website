@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | Dr Morris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">Dr Morris Oncology</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="appointment.html">Contact</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section>
+        <h1>Patient Resources</h1>
+        <p>Provide helpful links, downloadable information, or preparatory guides so patients know what to expect before each appointment. Update these placeholders with your preferred resources.</p>
+      </section>
+
+      <section>
+        <h2>Information Sheets</h2>
+        <div class="service-list">
+          <article class="service-card">
+            <h3>Preparing for Radiotherapy</h3>
+            <p>Outline fasting instructions, medication guidance, and what to bring on treatment day.</p>
+          </article>
+          <article class="service-card">
+            <h3>Aftercare for Brachytherapy</h3>
+            <p>Explain side-effect monitoring, follow-up appointments, and emergency contact details.</p>
+          </article>
+          <article class="service-card">
+            <h3>Clinical Trials Overview</h3>
+            <p>Share a summary of active trials, eligibility considerations, and how to ask about participation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Support Services</h2>
+        <ul>
+          <li>Specialist nurse helpline for symptom advice.</li>
+          <li>Links to counselling, nutrition, or survivorship programmes.</li>
+          <li>Charity and patient advocacy organisations relevant to prostate and skin cancers.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>London Bridge Hospital, 29 Tooley Street, London SE1 2PR</p>
+      <p>Phone: 020 7234 2939 | Email: PA.Smorris@hcaconsultant.co.uk</p>
+      <p>&copy; <span id="year"></span> Dr Morris Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

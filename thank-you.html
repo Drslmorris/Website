@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Dr Morris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">Dr Morris Oncology</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="appointment.html">Contact</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section>
+        <h1>Thank You</h1>
+        <p>Your appointment request has been sent successfully. The medical secretary team will review your details and reply with available clinic times.</p>
+        <p>If you need to provide additional information, please contact Sally Isaacs at <a href="mailto:PA.Smorris@hcaconsultant.co.uk">PA.Smorris@hcaconsultant.co.uk</a> or call 020 7234 2939 / 2998.</p>
+        <p><a class="button" href="index.html">Return to homepage</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>London Bridge Hospital, 29 Tooley Street, London SE1 2PR</p>
+      <p>Phone: 020 7234 2939 | Email: PA.Smorris@hcaconsultant.co.uk</p>
+      <p>&copy; <span id="year"></span> Dr Morris Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
